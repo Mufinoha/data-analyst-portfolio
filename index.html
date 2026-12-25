@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Martin | Data Analyst</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <header>
+    <nav class="navbar">
+        <a href="#home" class="logo">Martin | Data Analyst</a>
+
+        <ul class="nav-links">
+            <li><a href="#about">O mně</a></li>
+            <li><a href="#skills">Dovednosti</a></li>
+            <li><a href="#projects">Projekty</a></li>
+            <li><a href="#contact">Kontakt</a></li>
+        </ul>
+    </nav>
+</header>
+
+    <main>
+        <section id="home" class="hero">
+
+    <div class="hero-content">
+        <span class="hero-label">
+            DATA ANALYTICS • VISUALIZATION
+        </span>
+
+        <h1>Ahoj, jsem <span>Martin.</span></h1>
+        <h2>Data Analyst</h2>
+
+        <p>
+            Proměňuji data v přehledné analýzy,
+            interaktivní dashboardy a užitečné informace.
+            Pracuji s Pythonem, SQL, Power BI, Tableau a Excelem.
+        </p>
+
+        <a href="#projects" class="btn">
+            Moje projekty →
+        </a>
+    </div>
+
+</section>
+
+        <section id="about" class="section">
+            <h2>O mně</h2>
+            <p>
+                Pracuji s daty pomocí Pythonu, SQL,
+                Power BI, Tableau a Excelu.
+                Baví mě hledat souvislosti v datech
+                a prezentovat výsledky srozumitelnou formou.
+            </p>
+        </section>
+
+        <section id="skills" class="section">
+            <h2>Moje dovednosti</h2>
+
+            <div class="skills-container">
+                <span>Python</span>
+                <span>SQL</span>
+                <span>Power BI</span>
+                <span>Tableau</span>
+                <span>Excel</span>
+                <span>Plotly</span>
+                <span>Dash</span>
+            </div>
+        </section>
+
+        <section id="projects" class="section">
+
+    <h2>Moje projekty</h2>
+
+    <div class="projects-grid">
+
+        <!-- Projekt 1 -->
+        <article class="project-card">
+            <img src="images/covid-dashboard.png"
+                 alt="COVID-19 Dashboard"
+                 class="project-image"
+                 loading="lazy">
+
+            <h3>COVID-19 Dashboard</h3>
+            <p>
+                Interaktivní analytický dashboard zaměřený
+                na vývoj pandemie COVID-19 v letech 2020–2022.
+
+                Umožňuje filtrovat data podle země a časového
+                období a sledovat vývoj počtu případů,
+                úmrtí a smrtnosti.
+
+                Součástí jsou KPI ukazatele a časové grafy.
+            </p>
+
+            <p class="project-source">
+            <strong>Zdroj dat:</strong> Our World in Data
+            </p>
+
+            <details class="project-details">
+                <summary>Zobrazit analytický postup</summary>
+
+                <h4>Analytický postup</h4>
+
+                <ul>
+                    <li>
+                        Výběr relevantních sloupců z datasetu
+                        Our World in Data.
+                    </li>
+                    <li>
+                        Převod datového sloupce a příprava
+                        filtrů podle země a období.
+                    </li>
+                    <li>
+                        Filtrování a chronologické řazení
+                        dat pomocí Pandas.
+                    </li>
+                    <li>
+                        Výpočet kumulativních KPI ukazatelů
+                        a poměru úmrtí k případům (CFR).
+                    </li>
+                    <li>
+                        Tvorba interaktivních časových grafů
+                        pomocí Plotly.
+                    </li>
+                    <li>
+                        Propojení filtrů, KPI a grafů
+                        prostřednictvím Dash callbacku.
+                    </li>
+                    </ul>
+            </details>
+
+            <span>Python | Pandas | Plotly | Dash</span>
+        </article>
+
+        <!-- Projekt 2 -->
+        <article class="project-card">
+            <img src="images/covid-vaccination.png"
+                 alt="COVID-19 Vaccination Dashboard"
+                 class="project-image"
+                 loading="lazy">
+
+            <h3>Vaccination Dashboard</h3>
+            <p>
+                Interaktivní dashboard pro porovnání očkování proti COVID-19
+                mezi zeměmi. Zobrazuje celkový počet podaných dávek
+                a počet dávek na obyvatele.
+
+                Uživatel může pomocí posuvníku měnit počet
+                zobrazovaných zemí od 5 do 20.
+            </p>
+
+            <p class="project-source">
+            <strong>Zdroj dat:</strong> Our World in Data
+            </p>
+
+            <details class="project-details">
+            <summary>Zobrazit analytický postup</summary>
+
+            <h4>Analytický postup</h4>
+
+            <ul>
+                <li>Převod datového sloupce a výběr záznamů
+                    s dostupnými údaji o očkování k poslednímu datu datasetu.</li>
+                <li>Výběr relevantních sloupců pomocí Pandas.</li>
+                <li>Výpočet počtu podaných očkovacích dávek na obyvatele.</li>
+                <li>Výběr Top N zemí podle absolutního počtu dávek
+                    a podle dávek na obyvatele.</li>
+                <li>Tvorba dvou srovnávacích sloupcových grafů pomocí Plotly.</li>
+                <li>Propojení posuvníku a grafů prostřednictvím Dash callbacku.</li>
+            </ul>
+            </details>
+
+            <span>Python | Pandas | Plotly | Dash</span>
+        </article>
+
+        <!-- Projekt 3 -->
+        <article class="project-card">
+            <img src="images/covid-map.png"
+                 alt="COVID-19 Geographical Analysis"
+                 class="project-image"
+                 loading="lazy">
+
+            <h3>Geographical Analysis</h3>
+            <p>
+                Interaktivní geografická analýza pandemie COVID-19
+                založená na datech jednotlivých zemí.
+
+                Dashboard umožňuje filtrovat výsledky podle
+                kontinentu a sledovat pět různých metrik:
+                případy, úmrtí, testování, očkování a počet
+                očkovaných osob.
+
+                Velikost bublin na mapě odpovídá hodnotě
+                vybrané metriky.
+            </p>
+
+            <p class="project-source">
+            <strong>Zdroj dat:</strong> Our World in Data
+            </p>
+
+            <details class="project-details">
+                <summary>Zobrazit analytický postup</summary>
+
+                <h4>Analytický postup</h4>
+
+                <ul>
+                    <li>
+                         Výběr relevantních epidemiologických
+                         a geografických údajů z datasetu.
+                    </li>
+                    <li>
+                        Převod datového sloupce a kontrola
+                        dostupnosti hodnot.
+                    </li>
+                    <li>
+                        Výběr záznamů k poslednímu datu datasetu.
+                    </li>
+                    <li>
+                        Filtrování podle kontinentu a odstranění
+                        chybějících nebo záporných hodnot metriky.
+                    </li>
+                    <li>
+                        Vytvoření interaktivní bublinové mapy
+                        pomocí Plotly.
+                    </li>
+                    <li>
+                        Propojení filtrů, nadpisu a mapy
+                        prostřednictvím Dash callbacku.
+                    </li>
+                </ul>
+            </details>
+
+            <span>Python | Pandas | Plotly | Dash</span>
+        </article>
+
+        <!-- Projekt 4 -->
+        <article class="project-card">
+            <img src="images/covid-comparison.png"
+                 alt="Czechia vs Slovakia"
+                 class="project-image"
+                 loading="lazy">
+
+            <h3>Czechia vs. Slovakia</h3>
+            <p>
+                Srovnávací analýza vývoje nových případů
+                COVID-19 v České republice a na Slovensku.
+
+                Interaktivní časový graf umožňuje sledovat
+                vývoj pandemie v obou zemích a porovnávat
+                počty nových případů v jednotlivých dnech.
+            </p>
+
+            <p class="project-source">
+            <strong>Zdroj dat:</strong> Our World in Data
+            </p>
+
+            <details class="project-details">
+                <summary>Zobrazit analytický postup</summary>
+
+                <h4>Analytický postup</h4>
+
+                <ul>
+                    <li>
+                        Výběr dat pro Českou republiku a Slovensko
+                        pomocí Pandas.
+                    </li>
+                    <li>
+                        Převod datového sloupce na typ datetime.
+                    </li>
+                    <li>
+                        Chronologické seřazení záznamů
+                        podle země a data.
+                    </li>
+                    <li>
+                        Vytvoření dvou časových řad
+                        pomocí Plotly Express.
+                    </li>
+                    <li>
+                        Nastavení společného interaktivního
+                        hoveru pro porovnávání hodnot.
+                    </li>
+                    <li>
+                        Úprava formátování os, legendy
+                        a grafického vzhledu.
+                    </li>
+                </ul>
+            </details>
+
+            <span>Python | Pandas | Plotly</span>
+        </article>
+
+        <!-- Projekt 5: World Population Analysis -->
+        <article class="project-card">
+
+            <!-- Hlavní obrázek projektu -->
+            <img
+                id="population-main-image"
+                src="images/population-overview.png"
+                alt="World Population - Celkový přehled"
+                class="project-image"
+                loading="lazy"
+            >
+
+            <!-- Galerie náhledů -->
+            <div class="project-gallery">
+
+                <button
+                    class="gallery-thumb"
+                    type="button"
+                    data-image="images/population-home.png"
+                    data-alt="World Population - Úvodní stránka"
+                    aria-label="Zobrazit úvodní stránku"
+                    aria-pressed="false"
+                >
+                    <img src="images/population-home.png"
+                        alt=""
+                        loading="lazy">
+                </button>
+
+                <button
+                    class="gallery-thumb active"
+                    type="button"
+                    data-image="images/population-overview.png"
+                    data-alt="World Population - Celkový přehled"
+                    aria-label="Zobrazit celkový přehled"
+                    aria-pressed="true"
+                >
+                    <img src="images/population-overview.png"
+                        alt=""
+                        loading="lazy">
+                </button>
+
+                <button
+                    class="gallery-thumb"
+                    type="button"
+                    data-image="images/population-detail.png"
+                    data-alt="World Population - Detailní pohled"
+                    aria-label="Zobrazit detailní pohled"
+                    aria-pressed="false"
+                >
+                    <img src="images/population-detail.png"
+                        alt=""
+                        loading="lazy">
+                </button>
+
+            </div>
+
+            <h3>World Population Analysis</h3>
+
+            <p>
+                Interaktivní Power BI sestava zaměřená
+                na vývoj světové populace v letech 1970–2022.
+
+                Umožňuje porovnávat populaci kontinentů,
+                analyzovat demografické zastoupení mužů a žen
+                a sledovat historický vývoj jednotlivých zemí.
+
+                Součástí jsou geografické vizualizace,
+                KPI ukazatele a interaktivní filtry.
+            </p>
+
+            <p class="project-source">
+                <strong>Zdroj dat:</strong> Kaggle – World Population
+            </p>
+
+            <details class="project-details">
+                <summary>Zobrazit analytický postup</summary>
+
+                <h4>Analytický postup</h4>
+
+                <ul>
+                    <li>Import a příprava populačních dat.</li>
+                    <li>Vytvoření datového modelu a relací mezi tabulkami.</li>
+                    <li>Analýza populačního vývoje v jednotlivých letech.</li>
+                    <li>Porovnání zemí a kontinentů podle populace.</li>
+                    <li>Vizualizace demografických ukazatelů a geografických dat.</li>
+                    <li>Vytvoření interaktivních filtrů a navigace mezi stránkami.</li>
+                </ul>
+            </details>
+
+            <span>Power BI | Data Modeling | Data Visualization</span>
+
+        </article>
+
+    </div>
+
+</section>
+    </main>
+
+    <footer>
+        <p>© 2026 Martin | Data Analyst</p>
+    </footer>
+
+<div id="image-modal" class="image-modal" role="dialog"
+     aria-modal="true" aria-label="Náhled projektu" hidden>
+    <button id="modal-close" class="modal-close"
+            type="button" aria-label="Zavřít náhled">
+        &times;
+    </button>
+    <img id="modal-image" src="" alt="">
+</div></body>
+</html>

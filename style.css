@@ -1,0 +1,528 @@
+/* Základní nastavení */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #0f172a;
+    color: #f8fafc;
+    line-height: 1.6;
+}
+
+/* Navigace */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    padding: 20px 8%;
+    background-color: #1e293b;
+}
+
+.logo {
+    font-size: 20px;
+    font-weight: bold;
+    color: #38bdf8;
+    text-decoration: none;
+}
+
+.nav-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+    list-style: none;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+}
+
+.nav-links a:hover {
+    color: #38bdf8;
+}
+
+/* Úvodní část */
+.hero {
+    min-height: 70vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.hero h1 {
+    font-size: 48px;
+}
+
+.hero h2 {
+    color: #38bdf8;
+    font-size: 30px;
+}
+
+.hero p {
+    max-width: 600px;
+    margin: 20px 0;
+}
+
+/* Tlačítko */
+.btn {
+    display: inline-block;
+    padding: 12px 25px;
+    background-color: #0284c7;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+}
+
+.btn:hover {
+    background-color: #0369a1;
+}
+
+/* Sekce */
+.section {
+    padding: 70px 10%;
+}
+
+.section h2 {
+    margin-bottom: 25px;
+    color: #38bdf8;
+}
+
+/* Dovednosti */
+.skills-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.skills-container span {
+    background-color: #1e293b;
+    padding: 12px 20px;
+    border-radius: 8px;
+}
+
+/* Projekty */
+.project-card {
+    background-color: #1e293b;
+    padding: 25px;
+    border-radius: 12px;
+    max-width: 500px;
+}
+
+.project-card h3 {
+    margin-bottom: 10px;
+}
+
+.project-card span {
+    display: block;
+    margin-top: 15px;
+    color: #38bdf8;
+}
+
+/* Patička */
+footer {
+    text-align: center;
+    padding: 25px;
+    background-color: #1e293b;
+}
+
+/* Mobilní zařízení */
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+    }
+
+    .nav-links {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    .hero h2 {
+        font-size: 24px;
+    }
+
+    .section {
+        padding: 50px 6%;
+    }
+}
+/* ===== KROK 3: PROFESIONÁLNÍ DESIGN ===== */
+
+/* Plynulé posouvání stránky */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Lepší vzhled textu */
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background-color: #0f172a;
+    color: #f8fafc;
+}
+
+/* Úvodní sekce */
+.hero {
+    min-height: 75vh;
+    padding: 100px 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.hero-content {
+    max-width: 800px;
+}
+
+/* Malý popisek nad nadpisem */
+.hero-label {
+    display: inline-block;
+    color: #38bdf8;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+}
+
+/* Hlavní nadpis */
+.hero h1 {
+    font-size: clamp(36px, 5vw, 64px);
+    font-weight: 700;
+    line-height: 1.2;
+    margin-bottom: 15px;
+}
+
+.hero h1 span {
+    color: #38bdf8;
+}
+
+.hero h2 {
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    max-width: 650px;
+    margin: 0 auto 30px;
+    color: #cbd5e1;
+    font-size: 17px;
+}
+
+/* Tlačítko */
+.btn {
+    display: inline-block;
+    padding: 14px 30px;
+    border-radius: 10px;
+    background: #0284c7;
+    color: #ffffff;
+    font-weight: 600;
+    text-decoration: none;
+    transition: background 0.3s, transform 0.3s;
+}
+
+.btn:hover {
+    background: #0369a1;
+    transform: translateY(-3px);
+}
+
+/* Sekce stránky */
+.section {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 80px 30px;
+}
+
+.section h2 {
+    font-size: 30px;
+    margin-bottom: 30px;
+}
+
+/* Dovednosti */
+.skills-container span {
+    background: #1e293b;
+    border: 1px solid #334155;
+    transition: transform 0.3s;
+}
+
+.skills-container span:hover {
+    transform: translateY(-5px);
+}
+
+/* Projektové karty */
+.project-card {
+    background: #1e293b;
+    border: 1px solid #334155;
+    padding: 30px;
+    border-radius: 16px;
+    transition: transform 0.3s, border-color 0.3s;
+}
+
+.project-card:hover {
+    transform: translateY(-5px);
+    border-color: #38bdf8;
+}
+
+/* Menší obrazovky */
+@media (max-width: 768px) {
+    .hero {
+        min-height: 65vh;
+        padding: 70px 20px;
+    }
+
+    .hero h2 {
+        font-size: 23px;
+    }
+
+    .hero p {
+        font-size: 15px;
+    }
+
+    .section {
+        padding: 60px 20px;
+    }
+}
+
+/* ===== PROJEKTOVÉ KARTY ===== */
+
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 30px;
+}
+
+.project-card {
+    max-width: none;
+    min-width: 0;
+    overflow: hidden;
+    padding: 20px;
+}
+
+.project-card img {
+    display: block;
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    object-position: top;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+.project-card h3 {
+    font-size: 22px;
+    margin-bottom: 12px;
+}
+
+.project-card p {
+    color: #cbd5e1;
+    margin-bottom: 15px;
+}
+
+.project-card span {
+    color: #38bdf8;
+    font-size: 14px;
+}
+
+/* Responzivní rozložení */
+@media (max-width: 768px) {
+    .projects-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .project-card img {
+        height: 200px;
+    }
+}
+
+/* Klikatelné obrázky projektů */
+.project-image {
+    cursor: zoom-in;
+}
+
+.image-modal[hidden] {
+    display: none;
+}
+
+/* Překryv celé obrazovky */
+.image-modal {
+    position: fixed;
+    inset: 0;
+    z-index: 1000;
+    background: rgba(0, 0, 0, 0.92);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 55px 20px 20px;
+}
+
+/* Obrázek v náhledu */
+.image-modal img {
+    display: block;
+    max-width: 95vw;
+    max-height: 90vh;
+    width: auto;
+    height: auto;
+    object-fit: contain;
+    border-radius: 8px;
+}
+
+/* Zavírací tlačítko */
+.modal-close {
+    position: absolute;
+    top: 12px;
+    right: 25px;
+    color: white;
+    background: transparent;
+    border: 0;
+    font-size: 38px;
+    cursor: pointer;
+}
+
+/* Zdroj dat u projektu */
+.project-source {
+    font-size: 14px;
+    color: #94a3b8;
+    margin-top: 12px;
+}
+
+.project-source strong {
+    color: #f8fafc;
+}
+
+/* Analytický postup projektu */
+
+.project-details {
+    margin-top: 20px;
+    padding-top: 15px;
+    border-top: 1px solid #334155;
+}
+
+.project-details h4 {
+    color: #38bdf8;
+    margin-bottom: 12px;
+    font-size: 17px;
+}
+
+.project-details ul {
+    padding-left: 20px;
+    color: #cbd5e1;
+}
+
+.project-details li {
+    margin-bottom: 8px;
+    line-height: 1.6;
+}
+
+/* Sbalovací analytický postup */
+.project-details summary {
+    cursor: pointer;
+    color: #38bdf8;
+    font-weight: 600;
+    padding: 8px 0;
+}
+
+.project-details summary:hover {
+    color: #7dd3fc;
+}
+
+.project-details[open] summary {
+    margin-bottom: 15px;
+}
+
+/* Galerie Power BI projektu */
+
+.project-gallery {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.project-gallery .gallery-image {
+    width: 100%;
+    height: 90px;
+    object-fit: cover;
+    object-position: top;
+    border-radius: 6px;
+    cursor: zoom-in;
+    margin-bottom: 0;
+    border: 1px solid #334155;
+}
+
+.project-gallery .gallery-image:hover {
+    border-color: #38bdf8;
+}
+
+@media (max-width: 768px) {
+    .project-gallery .gallery-image {
+        height: 65px;
+    }
+}
+
+/* Interaktivní galerie Power BI */
+
+.gallery-thumb {
+    display: block;
+    width: 100%;
+    padding: 0;
+    border: 2px solid transparent;
+    border-radius: 8px;
+    background: transparent;
+    cursor: pointer;
+    overflow: hidden;
+    transition: border-color 0.2s, transform 0.2s;
+}
+
+.gallery-thumb img {
+    display: block;
+    width: 100%;
+    height: 90px;
+    object-fit: cover;
+    object-position: top;
+    margin: 0;
+    border-radius: 6px;
+}
+
+.gallery-thumb:hover {
+    transform: translateY(-3px);
+    border-color: #fb923c;
+}
+
+.gallery-thumb.active {
+    border-color: #E86A33;
+}
+
+.gallery-thumb:focus-visible {
+    outline: 2px solid #38bdf8;
+    outline-offset: 3px;
+}
+
+@media (max-width: 768px) {
+    .gallery-thumb img {
+        height: 65px;
+    }
+}
+
+/* Jemné gradientové pozadí úvodní sekce */
+
+.hero {
+    background:
+        radial-gradient(
+            ellipse at 50% 40%,
+            rgba(14, 165, 233, 0.16) 0%,
+            rgba(15, 23, 42, 0) 65%
+        ),
+        #0f172a;
+}
