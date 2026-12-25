@@ -569,3 +569,99 @@ body {
 .contact-separator {
     color: #38bdf8;
 }
+
+/* Kompaktnější úvodní sekce */
+
+.hero {
+    min-height: 55vh;
+    padding: 65px 20px 45px;
+}
+
+/* Rozestupy v sekci O mně */
+
+#about {
+    padding-top: 45px;
+}
+
+#about p {
+    margin-bottom: 22px;
+    line-height: 1.8;
+}
+
+/* Mobilní zobrazení */
+
+@media (max-width: 768px) {
+    .hero {
+        min-height: 50vh;
+        padding: 60px 20px 35px;
+    }
+
+    #about {
+        padding-top: 35px;
+    }
+}
+
+/* Vzdělání a certifikace */
+
+.education-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+    align-items: stretch;
+}
+
+.education-card {
+    background-color: #1e293b;
+    border: 1px solid #334155;
+    border-radius: 16px;
+    padding: 30px;
+    min-width: 0;
+}
+
+.education-card h3 {
+    color: #38bdf8;
+    font-size: 22px;
+    margin-bottom: 16px;
+}
+
+.education-card p {
+    color: #cbd5e1;
+    line-height: 1.7;
+    margin-bottom: 10px;
+}
+
+.education-card strong {
+    color: #f8fafc;
+}
+
+/* Zobrazení na mobilu */
+
+@media (max-width: 768px) {
+    .education-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Dvě certifikační karty vedle sebe */
+
+#education .education-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+    align-items: stretch;
+}
+
+#education .education-card {
+    width: 100%;
+    max-width: none;
+    min-width: 0;
+    margin: 0;
+}
+
+/* Na mobilu zůstanou pod sebou */
+
+@media (max-width: 768px) {
+    #education .education-grid {
+        grid-template-columns: 1fr;
+    }
+}
