@@ -726,3 +726,25 @@ body {
     margin-top: auto;
     padding-top: 20px;
 }
+
+/* Sjednocení rozložení projektových karet */
+
+.project-card {
+    display: flex;
+    flex-direction: column;
+}
+
+/* Popis projektu zabere dostupný prostor */
+.project-card > p:not(.project-source) {
+    flex-grow: 1;
+}
+
+/* Zdroj dat a další informace zůstanou dole */
+.project-card .project-source {
+    margin-top: auto;
+}
+
+/* Technologie */
+.project-card > span {
+    margin-top: 15px;
+}
