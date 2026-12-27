@@ -665,3 +665,24 @@ body {
         grid-template-columns: 1fr;
     }
 }
+
+/* Odkazy na certifikáty */
+
+.certificate-link {
+    display: inline-block;
+    margin-top: 18px;
+    color: #38bdf8;
+    font-size: 15px;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.certificate-link:hover {
+    color: #7dd3fc;
+    text-decoration: underline;
+}
+
+.certificate-link:focus-visible {
+    outline: 2px solid #38bdf8;
+    outline-offset: 4px;
+}
