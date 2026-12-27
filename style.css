@@ -686,3 +686,43 @@ body {
     outline: 2px solid #38bdf8;
     outline-offset: 4px;
 }
+
+/* Tři certifikační karty vedle sebe */
+
+#education .education-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+}
+
+#education .education-card {
+    min-width: 0;
+    width: 100%;
+    max-width: none;
+}
+
+/* Tablet */
+@media (max-width: 1000px) {
+    #education .education-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+/* Mobil */
+@media (max-width: 768px) {
+    #education .education-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Zarovnání odkazů na spodní okraj karet */
+
+.education-card {
+    display: flex;
+    flex-direction: column;
+}
+
+.education-card .certificate-link {
+    margin-top: auto;
+    padding-top: 20px;
+}
