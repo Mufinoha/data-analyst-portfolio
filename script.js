@@ -47,31 +47,27 @@ document.addEventListener("keydown", event => {
     }
 });
 
-// Interaktivní galerie World Population Analysis
+// Interaktivní galerie jednotlivých projektů
 
-const populationMainImage = document.getElementById(
-    "population-main-image"
-);
+const projectGalleries = document.querySelectorAll(".project-gallery");
 
-const galleryThumbs = document.querySelectorAll(
-    ".project-gallery .gallery-thumb"
-);
+projectGalleries.forEach(gallery => {
+    const projectCard = gallery.closest(".project-card");
+    const mainImage = projectCard.querySelector(".project-image");
+    const thumbs = gallery.querySelectorAll(".gallery-thumb");
 
-galleryThumbs.forEach(thumb => {
-    thumb.addEventListener("click", () => {
+    thumbs.forEach(thumb => {
+        thumb.addEventListener("click", () => {
+            mainImage.src = thumb.dataset.image;
+            mainImage.alt = thumb.dataset.alt;
 
-        const imagePath = thumb.dataset.image;
-        const imageAlt = thumb.dataset.alt;
+            thumbs.forEach(item => {
+                item.classList.remove("active");
+                item.setAttribute("aria-pressed", "false");
+            });
 
-        populationMainImage.src = imagePath;
-        populationMainImage.alt = imageAlt;
-
-        galleryThumbs.forEach(item => {
-            item.classList.remove("active");
-            item.setAttribute("aria-pressed", "false");
+            thumb.classList.add("active");
+            thumb.setAttribute("aria-pressed", "true");
         });
-
-        thumb.classList.add("active");
-        thumb.setAttribute("aria-pressed", "true");
     });
 });
