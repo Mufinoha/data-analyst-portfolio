@@ -1,11 +1,10 @@
-
 # Martin Lébl | Data Analyst Portfolio
 
 Vítejte v mém portfoliu datového analytika!
 
 Jsem začínající datový analytik, který si rozvíjí znalosti prostřednictvím vlastních projektů a praktického vzdělávání. Zaměřuji se na přípravu a analýzu dat, interaktivní dashboardy a srozumitelnou prezentaci výsledků.
 
-🌐 **[Zobrazit moje webové portfolio](https://mufinoha.github.io/data-analyst-portfolio/)**
+🌐 **https://mufinoha.github.io/data-analyst-portfolio/**
 
 ## Technologie a dovednosti
 
@@ -13,7 +12,7 @@ Jsem začínající datový analytik, který si rozvíjí znalosti prostřednict
 - **SQL:** dotazování, JOIN, agregace, CTE
 - **Power BI:** vizualizace, datové modelování, interaktivní reporty
 - **Excel:** zpracování dat, analýza a reporting
-- **Tableau:** datové vizualizace
+- **Tableau:** datové vizualizace, interaktivní dashboardy, parametry, filtry a clustery
 - **Web:** HTML, CSS, JavaScript
 
 ## Moje projekty
@@ -46,12 +45,38 @@ Srovnání vývoje nových případů COVID-19 v Česku a na Slovensku pomocí i
 **Technologie:** Python, Pandas, Plotly  
 **Zdroj dat:** Our World in Data
 
+**[GitHub repozitář COVID-19 projektů](https://github.com/Mufinoha/covid-19-data-analysis)**
+
 ### 5. World Population Analysis
 
 Vícestránková Power BI sestava zaměřená na vývoj světové populace v letech 1970–2022. Obsahuje populační přehledy, demografické grafy, historické KPI a geografické vizualizace.
 
-**Technologie:** Power BI, datové modelování, vizualizace  
-**Zdroj dat:** Kaggle – World Population
+Projekt využívá data World Bank pro analýzu 217 zemí a území. Součástí jsou dynamické DAX výpočty, interaktivní filtry a mapové vizualizace Azure Maps.
+
+**Technologie:** Power BI, Power Query, DAX, datové modelování, Azure Maps  
+**Zdroj dat:** World Bank Open Data
+
+**[GitHub repozitář World Population Analysis](https://github.com/Mufinoha/world-population-analysis)**
+
+### 6. FIFA 19 Game Data Analysis
+
+Interaktivní analýza dat hráčů z videohry FIFA 19 vytvořená v Tableau. Projekt se zaměřuje na herní hodnocení hráčů, věk, národnost, tržní hodnoty, mzdy a výkupní klauzule.
+
+Analýza obsahuje čtyři interaktivní dashboardy propojené do Tableau Story:
+
+1. **Player Ranking:** žebříčky hráčů podle vybraných finančních ukazatelů.
+2. **Players by Country:** geografické rozložení hráčů a jejich herních hodnot.
+3. **Age & Player Value:** vztah věku, tržní hodnoty a celkového hodnocení hráčů.
+4. **Contracts & Wages:** analýza výkupních klauzulí, mezd a hráčských clusterů.
+
+**Technologie:** Tableau Desktop, Tableau Public, interaktivní dashboardy, parametry, filtry, clustery  
+**Zdroj dat:** Coders Lab, upravený dataset původně pocházející z Kaggle
+
+**[Otevřít interaktivní FIFA 19 Analysis na Tableau Public](https://public.tableau.com/views/FIFA19_Analysis_Extract/FIFA19Analysis?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)**
+
+**[GitHub repozitář FIFA 19 Analysis](https://github.com/Mufinoha/fifa19-tableau-analysis)**
+
+*Upozornění: Finanční hodnoty představují údaje z videohry FIFA 19, nikoli aktuální skutečné mzdy nebo tržní hodnoty fotbalistů.*
 
 ## Vzdělání a certifikace
 
@@ -69,9 +94,9 @@ Při učení a řešení technických problémů využívám také AI nástroje.
 
 ## Kontakt
 
-- [GitHub](https://github.com/Mufinoha)
-- [LinkedIn](https://www.linkedin.com/in/Mufinoha)
-- [Webové portfolio](https://mufinoha.github.io/data-analyst-portfolio/)
+- **GitHub:** [Mufinoha](https://github.com/Mufinoha)
+- **LinkedIn:** [Profesní profil](https://www.linkedin.com/in/Mufinoha)
+- **Webové portfolio:** https://mufinoha.github.io/data-analyst-portfolio/
 
 ---
 
