@@ -798,3 +798,32 @@ body {
         height: 65px;
     }
 }
+
+/* Logo ML jako jemný vodoznak v úvodní sekci */
+
+.hero {
+    position: relative;
+    isolation: isolate;
+}
+
+/* Logo a název webu v navigaci */
+
+.navbar .logo {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+}
+
+.navbar .navbar-logo {
+    display: block;
+    width: 40px;
+    height: 40px;
+    object-fit: contain;
+    flex-shrink: 0;
+}
+
+.navbar .logo span {
+    display: inline-block;
+    line-height: 1.2;
+}
